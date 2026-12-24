@@ -34,7 +34,7 @@ section{padding:80px 6vw}
 details{background:var(--card);padding:16px 20px;border-radius:12px;margin-bottom:12px}
 footer{background:var(--deep);color:#fff;padding:50px 6vw}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@property --c{syntax:"<color>";inherits:true;initial-value:#1673ee}
+@property --c{syntax:"<color>";inherits:true;initial-value:#5fa5ff}
 :root{transition:--c .8s;color-scheme:light}
 body{background:radial-gradient(ellipse at 60% 40%,color-mix(in srgb,var(--c) 28%,#fff),#fff 75%) fixed #fff;color:#10302f}
 nav{background:#ffffffd9;box-shadow:0 4px 20px color-mix(in srgb,var(--c) 30%,transparent)}
